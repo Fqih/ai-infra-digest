@@ -47,6 +47,7 @@ https://github.com/Fqih/ai-infra-digest/commits/main.atom
 ## Index
 
 <!-- index:start -->
+- [2026-12-12](digests/2026/12/2026-12-12.md)
 - [2026-12-11](digests/2026/12/2026-12-11.md)
 - [2026-12-10](digests/2026/12/2026-12-10.md)
 - [2026-12-09](digests/2026/12/2026-12-09.md)
