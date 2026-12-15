@@ -44,6 +44,12 @@ up  each new digest:
 https://github.com/Fqih/ai-infra-digest/commits/main.atom
 ```
 
+## Reporting a wrong bullet
+
+If a bullet misstates a release, open an issue with the digest date and the
+release link. The fix goes into that day's file by hand, and the commit says
+which bullet changed.
+
 ## Index
 
 <!-- index:start -->
