@@ -18,7 +18,8 @@ VPS (systemd timer, 07:00 WIB)
        vllm-project/vllm, ggml-org/llama.cpp, ROCm/ROCm, pytorch/pytorch,
        sgl-project/sglang, huggingface/transformers, NVIDIA/TensorRT-LLM
   -> 9Router (self-hosted OpenAI-compatible LLM router on the same VPS)
-  -> Gemini flash: 3-5 bullets per release from the release notes only
+  -> LLM (Gemini first, DeepSeek then GPT as fallbacks): 3-5 bullets per release
+     from the release notes only
   -> digests/YYYY/MM/YYYY-MM-DD.md + index below
   -> git commit + push to this repo (deploy key scoped to this repo)
 ```
@@ -32,7 +33,8 @@ Rules the agent follows:
 - Repos that ship many builds a day (llama.cpp) are grouped into one entry
   with a link to each build.
 - A day with no new releases gets no commit and no placeholder file.
-- If the LLM is unavailable, that day is skipped instead of being published
+- If a model fails (quota, 5xx, empty reply), the next one in the chain is tried.
+- If every model is unavailable, that day is skipped instead of being published
   without summaries.
 
 ## Following along
