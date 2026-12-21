@@ -36,6 +36,9 @@ Rules the agent follows:
 - If a model fails (quota, 5xx, empty reply), the next one in the chain is tried.
 - If every model is unavailable, that day is skipped instead of being published
   without summaries.
+- A file named `YYYY-MM-DD.md` covers releases published in the 24 hours
+  before 07:00 WIB (UTC+7) on that date, so a release from the evening before
+  shows up under the next day.
 
 ## Following along
 
