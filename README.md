@@ -73,6 +73,15 @@ Each digest lives at `digests/YYYY/MM/YYYY-MM-DD.md`, one folder per year and
 one per month, so a month of digests can be browsed from its folder, for
 example `digests/2026/12/`.
 
+## Reading a digest file
+
+Each file starts with a title and one line stating the window it covers. Then
+there is one `##` section per project, titled `owner/repo: N releases`, with
+the version range when several builds are grouped and `(pre-release)` when
+they are pre-releases. Most bullets start with a label such as `Feature:`,
+`Fix:`, `Perf:` or `Breaking:`. A `Source:` line under the bullets links every
+release the section covers.
+
 ## Index
 
 <!-- index:start -->
