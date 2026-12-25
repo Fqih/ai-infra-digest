@@ -82,6 +82,12 @@ they are pre-releases. Most bullets start with a label such as `Feature:`,
 `Fix:`, `Perf:` or `Breaking:`. A `Source:` line under the bullets links every
 release the section covers.
 
+## Gaps in the index
+
+A date missing from the index below means no file was written that day:
+either none of the tracked projects published a release in that window, or
+every model was unavailable and the day was skipped.
+
 ## Index
 
 <!-- index:start -->
