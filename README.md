@@ -67,6 +67,12 @@ which bullet changed.
 | Transformers | https://github.com/huggingface/transformers/releases |
 | TensorRT-LLM | https://github.com/NVIDIA/TensorRT-LLM/releases |
 
+## Folder layout
+
+Each digest lives at `digests/YYYY/MM/YYYY-MM-DD.md`, one folder per year and
+one per month, so a month of digests can be browsed from its folder, for
+example `digests/2026/12/`.
+
 ## Index
 
 <!-- index:start -->
