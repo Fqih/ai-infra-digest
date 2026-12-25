@@ -55,6 +55,18 @@ If a bullet misstates a release, open an issue with the digest date and the
 release link. The fix goes into that day's file by hand, and the commit says
 which bullet changed.
 
+## Tracked projects
+
+| Project | Releases page |
+|---|---|
+| vLLM | https://github.com/vllm-project/vllm/releases |
+| llama.cpp | https://github.com/ggml-org/llama.cpp/releases |
+| ROCm | https://github.com/ROCm/ROCm/releases |
+| PyTorch | https://github.com/pytorch/pytorch/releases |
+| SGLang | https://github.com/sgl-project/sglang/releases |
+| Transformers | https://github.com/huggingface/transformers/releases |
+| TensorRT-LLM | https://github.com/NVIDIA/TensorRT-LLM/releases |
+
 ## Index
 
 <!-- index:start -->
