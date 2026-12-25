@@ -109,6 +109,15 @@ or `fix:`. To list only the manual changes:
 git log --oneline --invert-grep --grep='^chore(bot)'
 ```
 
+## Cloning only the latest digests
+
+The history grows by one commit per day. When only the current files are
+needed, a shallow clone skips the history:
+
+```
+git clone --depth 1 https://github.com/Fqih/ai-infra-digest.git
+```
+
 ## Index
 
 <!-- index:start -->
