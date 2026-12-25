@@ -99,6 +99,16 @@ git grep -n -i "flash attention" -- digests/
 Without a clone, GitHub code search works on this repo, for example
 `repo:Fqih/ai-infra-digest path:digests Breaking`.
 
+## Bot commits and manual commits
+
+The agent's commits are always titled `chore(bot): daily digest YYYY-MM-DD`.
+Changes made by hand (docs, corrections) use other prefixes such as `docs:`
+or `fix:`. To list only the manual changes:
+
+```
+git log --oneline --invert-grep --grep='^chore(bot)'
+```
+
 ## Index
 
 <!-- index:start -->
