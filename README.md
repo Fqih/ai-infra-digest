@@ -88,6 +88,17 @@ A date missing from the index below means no file was written that day:
 either none of the tracked projects published a release in that window, or
 every model was unavailable and the day was skipped.
 
+## Searching past digests
+
+With a local clone, `git grep` searches every digest at once:
+
+```
+git grep -n -i "flash attention" -- digests/
+```
+
+Without a clone, GitHub code search works on this repo, for example
+`repo:Fqih/ai-infra-digest path:digests Breaking`.
+
 ## Index
 
 <!-- index:start -->
