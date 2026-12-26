@@ -121,6 +121,7 @@ git clone --depth 1 https://github.com/Fqih/ai-infra-digest.git
 ## Index
 
 <!-- index:start -->
+- [2026-12-26](digests/2026/12/2026-12-26.md)
 - [2026-12-25](digests/2026/12/2026-12-25.md)
 - [2026-12-24](digests/2026/12/2026-12-24.md)
 - [2026-12-23](digests/2026/12/2026-12-23.md)
